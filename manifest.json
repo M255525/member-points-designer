@@ -1,0 +1,16 @@
+{
+  "name": "會員點數制度設計",
+  "short_name": "點數設計",
+  "description": "點數送多少才不會賠？算出實際回饋率、點數成本占毛利、打平門檻與點數負債，並產生會員權益說明草稿",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2EADB",
+  "theme_color": "#3B2A1E",
+  "lang": "zh-TW",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

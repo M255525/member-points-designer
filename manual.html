@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>會員點數制度設計・操作手冊</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif+TC:wght@900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2E2219;--sub:#7A6652;--bg:#F2EADB;--paper:#FFFCF5;--line:#DCCBAE;--brown:#3B2A1E;--red:#B4322A;--teal:#255A5E}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;font-weight:500;font-size:17px;line-height:1.75}
+main{max-width:800px;margin:0 auto;padding:20px 16px 48px}
+h1,h2{font-family:'Noto Serif TC',serif;font-weight:900;line-height:1.35;color:var(--brown)}
+h1{font-size:30px;margin:0 0 6px}
+h2{font-size:22px;margin:4px 0 8px}
+section{background:var(--paper);border-radius:14px;border:1.5px solid var(--line);padding:12px 18px 14px;margin-top:14px}
+a{color:var(--teal);font-weight:700}
+li{margin:5px 0}
+ol,ul{padding-left:1.3em}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:520px}
+th,td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+th{background:#EFE4CF}
+.red{color:var(--red);font-weight:900}
+code{background:#EFE4CF;border-radius:4px;padding:0 4px}
+.eg{background:#F7EFDF;border-left:4px solid #C9A86F;border-radius:6px;padding:8px 12px;margin:8px 0}
+@media print{body{background:#fff}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<h1>會員點數制度設計・操作手冊</h1>
+<p><a href="index.html">← 回到工具</a></p>
+
+<section>
+<h2>這是什麼</h2>
+<p>「消費 100 元送 1 點、1 點折 1 元」聽起來只回饋 1%，但實際要花多少錢、會不會吃掉利潤、點數一直沒人用又會變成多少負債，很多店家是推出之後才發現。</p>
+<p>這個工具讓你在推出會員卡之前，先把規則填進去，算出：</p>
+<ul>
+<li><b>實際回饋率</b>：考慮「未滿不計」、會員等級倍數、生日加碼之後，客人真正拿到多少。</li>
+<li><b>點數成本占毛利</b>：每個月兌換點數要花掉多少毛利。</li>
+<li><b>要多賣多少才打平</b>：會員消費要增加幾 %，才補得回點數和會員系統的費用。</li>
+<li><b>點數負債</b>：還沒兌換的點數累積起來有多少面額。</li>
+<li><b>新會員要來幾次才換得到第一次</b>：太遠的話，客人會在中途放棄。</li>
+</ul>
+<p>不用註冊。資料只存在你這台裝置的瀏覽器，不會上傳。</p>
+</section>
+
+<section>
+<h2>三分鐘上手</h2>
+<ol>
+<li>在「① 規則設定」按「📋 套用店型範本」，選一個最接近你的店型（咖啡、零售、美業、電商、補教），先看看範例長什麼樣子。範本裡的店名和數字都是虛構的。</li>
+<li>把「店家與客人」改成你自己的客單價、毛利率、每月交易筆數。</li>
+<li>填入你打算用的集點與用點規則。上方的集點卡和右邊的重點數字會即時更新。</li>
+<li>看「③ 健檢」有沒有紅燈。紅燈要先處理，黃燈要留意。</li>
+<li>按「⧉ 複製這個方案」改幾個數字，到「④ 方案比較」看哪個划算（最多 3 個方案）。</li>
+<li>決定之後，到「⑤ 權益說明」複製會員辦法草稿，修改後就能公告。</li>
+</ol>
+</section>
+
+<section>
+<h2>欄位說明</h2>
+<div class="tw"><table>
+<tr><th>欄位</th><th>說明</th></tr>
+<tr><td>平均客單價</td><td>一筆消費平均多少錢。「每滿多少元得幾點」會用它來估算每筆實際拿到幾點。</td></tr>
+<tr><td>毛利率</td><td>售價扣掉進貨、材料成本之後剩下的比例。點數是從毛利裡面付出去的，所以這個數字很重要。</td></tr>
+<tr><td>會員消費占比</td><td>預計全店的消費有多少比例是會員消費。只有會員消費會拿點數。</td></tr>
+<tr><td>零頭怎麼算</td><td>「每滿才給」：消費 180 元、每滿 100 元給 1 點，就只給 1 點。「按比例給」：給 1.8 點。多數 POS 是每滿才給。</td></tr>
+<tr><td>點數用途</td><td>「折抵消費金額」直接在結帳扣錢；「兌換贈品」用贈品的進貨成本計算，負擔通常比較輕。</td></tr>
+<tr><td>單筆最多折抵</td><td>一筆消費最多可以用點數折抵幾 %。毛利薄的店可以設 20～50%，避免一筆交易全部用點數付。</td></tr>
+<tr><td>點數效期</td><td>點數幾個月後過期，填 0 代表不過期。不過期的點數會一直累積成負債。</td></tr>
+<tr><td>會員等級</td><td>最多 4 個等級，每個等級可以設點數倍數。「會員占比」要合計 100%，工具會依比例算出平均倍數。</td></tr>
+<tr><td>預估兌換率</td><td>發出去的點數最後有多少會被用掉。沒用掉的點數會過期，不用付出成本。</td></tr>
+<tr><td>預期會員多消費</td><td>有了點數之後，你預期會員的消費會增加幾 %。這是點數制度能不能賺錢的關鍵假設。</td></tr>
+<tr><td>會員系統月費</td><td>POS 會員模組、APP、簡訊通知等每個月的固定費用。</td></tr>
+</table></div>
+</section>
+
+<section>
+<h2>結果怎麼看</h2>
+<div class="eg">例：客單價 180 元的咖啡店，規則是「每滿 100 元得 1 點、1 點折 1 元」。字面上回饋 1%，但每筆只拿得到 1 點，實際回饋率是 1 ÷ 180 ＝ 0.56%。要換到 30 元的折抵，客人得來 30 次。</div>
+<ul>
+<li><b>實際回饋率</b>：每消費 1 元，客人實際拿到多少錢的點數。已經算進零頭不計、等級倍數、生日加碼。</li>
+<li><b>穩定後每月兌換成本</b>＝每月發出點數的面額 × 兌換率（兌換贈品時再乘以贈品成本率）。剛開始的幾個月點數還在累積，成本會比較低，「② 成本與負債」的 24 個月表格會一個月一個月算給你看。</li>
+<li><b>點數成本占會員毛利</b>：低於 15% 是綠燈，15～30% 黃燈，30% 以上紅燈（自訂的經驗法則）。</li>
+<li><b>要多買多少才打平</b>：會員多賣出去的部分也會拿點數，所以工具已經扣掉這部分再算。如果回饋率高過毛利率，賣越多賠越多，就會顯示「無法打平」。</li>
+<li><b>點數負債</b>：還沒兌換、也還沒過期的點數面額。會計上通常要估列成負債或遞延收入，記帳方式請洽會計師。</li>
+<li><b>第一次兌換要幾次</b>：新會員從 0 點（或入會禮點數）開始，大約要消費幾次才夠最低使用點數。常見做法是讓客人 3～5 次內就有第一次獎勵。</li>
+</ul>
+</section>
+
+<section>
+<h2>健檢會檢查什麼</h2>
+<ul>
+<li>會員等級的占比是否合計 100%。</li>
+<li>客單價是不是連一點都拿不到，或「未滿不計」吃掉太多回饋。</li>
+<li>回饋是否太少（每 100 元不到 0.5 元），客人感受不到。</li>
+<li>點數成本占毛利、打平門檻是否太高。</li>
+<li>新會員要來幾次才能第一次兌換。</li>
+<li>效期：不過期會累積負債；少於 6 個月容易引起客訴。</li>
+<li>入會禮是否比一筆消費的毛利還高（容易被重複註冊套利）。</li>
+<li>毛利低又允許全額折抵時，單筆交易可能賠錢。</li>
+</ul>
+<p class="red">門檻都是自行整理的經驗法則，不是法規或業界標準，請依你的生意判斷。</p>
+</section>
+
+<section>
+<h2>分享、列印與備份</h2>
+<ul>
+<li><b>🔗 分享</b>：複製一條連結，裡面包含你所有方案的設定，適合傳給合夥人或顧問看。對方打開時是「只看」模式，不會蓋掉他自己的資料；可以選擇存成自己的方案。拿到連結的人都看得到內容。</li>
+<li><b>🖨 列印</b>：印出集點卡、重點數字、成本與負債、健檢和權益說明草稿，可以另存成 PDF，每頁有浮水印。</li>
+<li><b>⬇ 下載 CSV</b>：24 個月的點數與成本表，可以用 Excel 開。</li>
+<li><b>⚙ 常用設定 → 方案資料</b>：下載備份檔、從備份檔還原、清除全部方案。換電腦或手機前先下載備份。</li>
+</ul>
+</section>
+
+<section>
+<h2>會員權益說明草稿</h2>
+<p>「⑤ 權益說明」會依你的規則自動寫好一份會員點數辦法草稿，包含集點方式、點數使用、效期、退貨處理與辦法調整的公告方式，可以直接複製或下載成文字檔。</p>
+<p>「🤖 複製 AI 潤飾提示詞」會把你的規則整理成一段提示詞，貼到 ChatGPT、Gemini、Claude 等任何 AI，請它改寫成給客人看的說明、想方案名稱，並從客人角度挑毛病。本工具不會把資料傳給任何 AI。</p>
+<p class="red">正式公告前請自行檢查。點數若是客人付錢購買或儲值取得，可能涉及禮券或預付型商品的相關規定，請先向主管機關或法律專業確認。</p>
+</section>
+
+<section>
+<h2>使用警語</h2>
+<ul>
+<li>本工具是規劃用的試算，不是會計、稅務或法律意見。</li>
+<li>兌換率、會員消費占比、會員多消費幾 % 都是你自己的假設，結果會跟著大幅變動；上線後請用會員系統的實際數字回來檢查。</li>
+<li>「每滿才給」以平均客單價估算，實際每筆金額有高有低，結果是概估。</li>
+<li>店型範本裡的店名與數字全部是虛構的假設值，不是調查數據。</li>
+<li>資料只存在這台裝置的瀏覽器，不會上傳。</li>
+</ul>
+</section>
+
+<section id="creator">
+<h2>創作者</h2>
+<div class="mk-creator">
+<style>.mk-creator{line-height:1.75}.mk-creator h3{margin:14px 0 6px;font-size:1.05em}.mk-creator table{width:100%;border-collapse:collapse;font-size:.95em}.mk-creator td,.mk-creator th{text-align:left;padding:5px 6px;border-bottom:1px solid rgba(128,128,128,.3);vertical-align:top}.mk-creator th{white-space:nowrap}.mk-creator ul{margin:4px 0;padding-left:1.4em}.mk-creator .mk-tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}.mk-creator .mk-tags span{border:1px solid rgba(128,128,128,.45);border-radius:999px;padding:1px 10px;font-size:.9em}</style>
+<p><b>Mark Tsai（蔡豐全）</b>為深耕創業輔導與數位轉型領域的顧問與講師，長期擔任勞動力發展署創業顧問與多項政府計畫的顧問、業師與評審委員，協助中小企業導入數據分析與 AI 工具、申請政府補助計畫，並具備跨境電商實務與講師培訓的豐富經驗。本工具是其推廣 AI 工具運用於教學與課程情境的作品之一。</p>
+<p>聯絡信箱：<a href="mailto:tsaimark@gmail.com">tsaimark@gmail.com</a></p>
+<h3>專長</h3>
+<div class="mk-tags"><span>銷售數據分析</span><span>AI 工具運用</span><span>政府補助計畫申請</span><span>創業</span><span>跨境電商</span></div>
+<h3>證照</h3>
+<table>
+<thead><tr><th>年度</th><th>證照</th></tr></thead>
+<tbody>
+<tr><td>2013</td><td>青創總會 創業輔導顧問師班</td></tr>
+<tr><td>2014</td><td>青創總會 網路行銷講師培訓班</td></tr>
+<tr><td>2016</td><td>阿里巴巴 P4P 認證講師</td></tr>
+<tr><td>2017</td><td>iCap 訓練規劃與評量職能基準課程</td></tr>
+<tr><td>2023</td><td>iCap 職能導向課程申請認證實作班</td></tr>
+<tr><td>2025</td><td>iPAS AI 應用規劃師－初級</td></tr>
+<tr><td>2025</td><td>新北市社會局 社區數位陪伴員</td></tr>
+</tbody>
+</table>
+<h3>經歷</h3>
+<ul>
+<li>勞動力發展署桃竹苗分署 創業顧問（2017－迄今）</li>
+<li>勞動力發展署（北北基）小型企業人力提升計畫 顧問（2019－迄今）</li>
+<li>勞動力發展署（桃竹苗）小型企業人力提升計畫 顧問（2019－迄今）</li>
+<li>農業部農業科技司「科技農企業雙軸轉型躍升發展」科技計畫 業師（2025－2026）</li>
+<li>勞動力發展署 企業人力資源提升計畫 審查委員（2024）</li>
+<li>勞動力發展署 職前訓練評鑑計畫 委員（2022）</li>
+<li>勞動部桃竹苗分署 桃竹苗區域運籌人力資源整合服務計畫 顧問（2022－2023）</li>
+<li>經濟部中小企業處 SBIR 海選專案 評審委員（2019－2024）</li>
+<li>勞動力發展署 數位學習課程清單審查會議 審查委員（2024－2025）</li>
+<li>輔仁大學創新跨領域學院 課務委員（2024－2025）</li>
+<li>台北市進出口商業同業公會 跨境電商生態村 顧問</li>
+<li>台灣網商協會 顧問</li>
+<li>中華職能開發策進會 顧問（2018－2020）</li>
+<li>新北市汽車美容人員職業工會 顧問（2023－迄今）</li>
+<li>中華網路行銷講師協會 顧問（2022－迄今）</li>
+<li>新北市社企電商基地 輔導顧問（2018－2020）</li>
+<li>阿里巴巴國際站平台 認證講師（2016）</li>
+<li>巨匠電腦 跨境電子商務班 講師（2016－2017）</li>
+</ul>
+</div>
+</section>
+
+<p style="text-align:center;font-size:14px;color:var(--sub);margin-top:18px">手冊訪客數 <img src="https://visitor-badge.laobi.icu/badge?page_id=m255525.memberpointsdesigner.manual" alt="訪客次數" height="20" style="vertical-align:middle"></p>
+</main>
+</body>
+</html>
