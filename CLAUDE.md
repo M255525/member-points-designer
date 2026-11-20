@@ -4,7 +4,7 @@
 
 - 純靜態：`index.html`（CSS）＋`data.js`（計算引擎 `window.MPD`，node 可 require）＋`app.js`（畫面）＋`watermark.js`（`MPD_WATERMARK` 馬克老師浮水印，列印用）＋`manual.html`＋PWA。
 - 本機預覽 port **8904**（`.claude/launch.json` 的 `member-points-designer`；程式牆 `LOCAL_APPS` static、host localhost）。visitor-badge `m255525.memberpointsdesigner`（手冊 `.manual`）。
-- **尚未上線**：`.github/workflows/pages.yml` 已備好（push master 部署 Pages），上線前先問使用者（實驗性新工具規則）。上線後要：AI 工具導航 `data.js` 的 `TOOLS` 加一行並放進情境、程式牆從 `LOCAL_APPS` 移到 `REPO_META`（github-dashboard 同步）、`MARKETING_SUB` 不需要（分類是資料儀表板）。
+- **2026-11-21 已上線** <https://m255525.github.io/member-points-designer/>（`gh repo create --public --source . --push` 後才 `POST pages build_type=workflow`，再 `gh workflow run pages.yml` 部署；分支規則是 master）。程式牆在 `REPO_META`（github-dashboard 同步）、AI 工具導航 `TOOLS`＋`customer` 情境第一站。改版後升 `service-worker.js` 的 `CACHE_NAME` 再 push。
 
 ## 計算規則（改了跑 `node tools/test_engine.mjs`，89 項含 2000 組亂數）
 - **每筆得點**：`round:'floor'`（每滿才給、未滿不計，多數 POS 的做法）＝ floor(客單價 ÷ 每滿多少元) × 點數；`exact` 按比例。用平均客單價估算，警語有寫是概估。
